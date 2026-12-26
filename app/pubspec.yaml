@@ -1,0 +1,22 @@
+name: smart_fan
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.7.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  google_fonts: ^1.1.1
+  flutter_blue: 0.6.3+1
+  flutter_bluetooth_serial: ^0.2.2
+  syncfusion_flutter_sliders: ^18.3.47-beta
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
