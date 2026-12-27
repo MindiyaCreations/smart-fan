@@ -1,10 +1,10 @@
 # 🌀 Smart Fan — Schedule-Aware Temperature-Controlled Fan
 
-> A fan that holds the temperature *you* want, *when* you want it — set a target temperature for each hour of the day and it continuously adjusts an AC fan's speed to match, using closed-loop heat-index control. **Represented Sri Lanka at the APICTA Awards 2021.**
+> A fan that holds the temperature *you* want, *when* you want it — set a target temperature for each hour of the day and it continuously adjusts an AC fan's speed to match, using closed-loop heat-index control. **Gold Medal at the SLAAS All Island School Inventors Competition 2019, and competed at the APICTA Awards 2021 representing Sri Lanka.**
 
 ![Role](https://img.shields.io/badge/Role-Individual_Project_%7C_Electronics_%7C_Firmware_%7C_App-8A2BE2)
 
-![Award](https://img.shields.io/badge/APICTA_2021-Represented_Sri_Lanka-gold) ![School](https://img.shields.io/badge/Royal_College-Colombo-8A1538) ![Date](https://img.shields.io/badge/2021-informational)
+![Gold Medal](https://img.shields.io/badge/🥇_Gold_Medal-SLAAS_School_Inventors_2019-gold) ![APICTA](https://img.shields.io/badge/APICTA_Awards_2021-Sri_Lanka-brightgreen) ![School](https://img.shields.io/badge/Royal_College-Colombo-8A1538) ![Date](https://img.shields.io/badge/2019–2021-informational)
 
 ![Arduino](https://img.shields.io/badge/Arduino-blue?logo=arduino&logoColor=white) ![TRIAC AC control](https://img.shields.io/badge/TRIAC_Zero--Cross_AC_Control-blue) ![DHT11](https://img.shields.io/badge/DHT11_Heat_Index-blue) ![RTC](https://img.shields.io/badge/RTC_24h_Scheduling-blue) ![Nokia 5110](https://img.shields.io/badge/Nokia_5110_LCD-blue) ![EEPROM](https://img.shields.io/badge/EEPROM_Persistence-blue) ![Bluetooth](https://img.shields.io/badge/HC--05_Bluetooth-blue) ![Flutter](https://img.shields.io/badge/Flutter_App-blue?logo=flutter&logoColor=white) ![Altium](https://img.shields.io/badge/Altium_Designer-blue)
 
@@ -14,7 +14,7 @@
 
 ## Overview
 
-Ordinary fans have one knob and no memory. The Smart Fan lets you define a **24-hour temperature profile** — a desired temperature for each hour — and then **automatically regulates an AC fan's speed** to keep the room at that target, measuring the actual heat index with a sensor and closing the loop. You set the schedule from on-device buttons or from a phone (Bluetooth / Wi-Fi app). This project represented Sri Lanka at the **APICTA (Asia Pacific ICT Alliance) Awards 2021**.
+Ordinary fans have one knob and no memory. The Smart Fan lets you define a **24-hour temperature profile** — a desired temperature for each hour — and then **automatically regulates an AC fan's speed** to keep the room at that target, measuring the actual heat index with a sensor and closing the loop. You set the schedule from on-device buttons or from a phone (Bluetooth / Wi-Fi app). It won a **Gold Medal at the SLAAS All Island School Inventors Competition (2019)** and went on to compete at the **APICTA (Asia Pacific ICT Alliance) Awards 2021**, representing Sri Lanka.
 
 ## The problem
 
@@ -56,7 +56,12 @@ A companion app sets the 24-hour temperature profile remotely — one slider per
 ## Results
 
 - Working closed-loop fan controller that maintains a scheduled target temperature and visibly varies fan speed with room conditions.
-- Selected to **represent Sri Lanka at APICTA 2021** — low cost (~$9) and a genuinely novel feature (scheduled, temperature-tracking fan control) not available in market fans.
+- Low cost (~$9) with a genuinely novel feature (scheduled, temperature-tracking fan control) not available in market fans.
+
+## 🏆 Recognition
+
+- 🥇 **Gold Medal — All Island School Inventors Competition 2019**, Sri Lanka Association for the Advancement of Science (SLAAS).
+- **APICTA (Asia Pacific ICT Alliance) Awards 2021** — competed representing Sri Lanka (Malaysia).
 
 ## What I learned
 
