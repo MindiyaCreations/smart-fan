@@ -4,7 +4,7 @@
 
 ![Role](https://img.shields.io/badge/Role-Individual_Project_%7C_Electronics_%7C_Firmware_%7C_App-8A2BE2)
 
-![Gold Medal](https://img.shields.io/badge/🥇_Gold_Medal-SLAAS_Invention_Competition_2019-gold) ![APICTA](https://img.shields.io/badge/APICTA_Invention_Competition_2021-Sri_Lanka_Representative-brightgreen) ![YCSC](https://img.shields.io/badge/Young_Computer_Scientist_2021-Merit-blue) ![School](https://img.shields.io/badge/Royal_College-Colombo-8A1538)
+![Gold Medal](https://img.shields.io/badge/🥇_Gold_Medal-SLAAS_Invention_Competition_2019-gold) ![APICTA](https://img.shields.io/badge/APICTA_Invention_Competition_2021-Sri_Lanka_Representative-brightgreen) ![YCSC](https://img.shields.io/badge/Young_Computer_Scientist_2021-Merit-blue)
 
 ![Arduino](https://img.shields.io/badge/Arduino-blue?logo=arduino&logoColor=white) ![TRIAC AC control](https://img.shields.io/badge/TRIAC_Zero--Cross_AC_Control-blue) ![DHT11](https://img.shields.io/badge/DHT11_Heat_Index-blue) ![RTC](https://img.shields.io/badge/RTC_24h_Scheduling-blue) ![Nokia 5110](https://img.shields.io/badge/Nokia_5110_LCD-blue) ![EEPROM](https://img.shields.io/badge/EEPROM_Persistence-blue) ![Bluetooth](https://img.shields.io/badge/HC--05_Bluetooth-blue) ![Flutter](https://img.shields.io/badge/Flutter_App-blue?logo=flutter&logoColor=white) ![Altium](https://img.shields.io/badge/Altium_Designer-blue)
 
