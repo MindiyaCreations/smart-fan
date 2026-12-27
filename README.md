@@ -1,10 +1,10 @@
 # 🌀 Smart Fan — Schedule-Aware Temperature-Controlled Fan
 
-> A fan that holds the temperature *you* want, *when* you want it — set a target temperature for each hour of the day and it continuously adjusts an AC fan's speed to match, using closed-loop heat-index control. **Gold Medal at the SLAAS All Island School Inventors Competition 2019, and competed at the APICTA Awards 2021 representing Sri Lanka.**
+> A fan that holds the temperature *you* want, *when* you want it — set a target temperature for each hour of the day and it continuously adjusts an AC fan's speed to match, using closed-loop heat-index control. **Gold Medal at the SLAAS Invention Competition 2019, Sri Lankan representative at the APICTA Invention Competition 2021, and a Merit at the Young Computer Scientist Competition 2021.**
 
 ![Role](https://img.shields.io/badge/Role-Individual_Project_%7C_Electronics_%7C_Firmware_%7C_App-8A2BE2)
 
-![Gold Medal](https://img.shields.io/badge/🥇_Gold_Medal-SLAAS_School_Inventors_2019-gold) ![APICTA](https://img.shields.io/badge/APICTA_Awards_2021-Sri_Lanka-brightgreen) ![School](https://img.shields.io/badge/Royal_College-Colombo-8A1538) ![Date](https://img.shields.io/badge/2019–2021-informational)
+![Gold Medal](https://img.shields.io/badge/🥇_Gold_Medal-SLAAS_Invention_Competition_2019-gold) ![APICTA](https://img.shields.io/badge/APICTA_Invention_Competition_2021-Sri_Lanka_Representative-brightgreen) ![YCSC](https://img.shields.io/badge/Young_Computer_Scientist_2021-Merit-blue) ![School](https://img.shields.io/badge/Royal_College-Colombo-8A1538)
 
 ![Arduino](https://img.shields.io/badge/Arduino-blue?logo=arduino&logoColor=white) ![TRIAC AC control](https://img.shields.io/badge/TRIAC_Zero--Cross_AC_Control-blue) ![DHT11](https://img.shields.io/badge/DHT11_Heat_Index-blue) ![RTC](https://img.shields.io/badge/RTC_24h_Scheduling-blue) ![Nokia 5110](https://img.shields.io/badge/Nokia_5110_LCD-blue) ![EEPROM](https://img.shields.io/badge/EEPROM_Persistence-blue) ![Bluetooth](https://img.shields.io/badge/HC--05_Bluetooth-blue) ![Flutter](https://img.shields.io/badge/Flutter_App-blue?logo=flutter&logoColor=white) ![Altium](https://img.shields.io/badge/Altium_Designer-blue)
 
@@ -14,7 +14,7 @@
 
 ## Overview
 
-Ordinary fans have one knob and no memory. The Smart Fan lets you define a **24-hour temperature profile** — a desired temperature for each hour — and then **automatically regulates an AC fan's speed** to keep the room at that target, measuring the actual heat index with a sensor and closing the loop. You set the schedule from on-device buttons or from a phone (Bluetooth / Wi-Fi app). It won a **Gold Medal at the SLAAS All Island School Inventors Competition (2019)** and went on to compete at the **APICTA (Asia Pacific ICT Alliance) Awards 2021**, representing Sri Lanka.
+Ordinary fans have one knob and no memory. The Smart Fan lets you define a **24-hour temperature profile** — a desired temperature for each hour — and then **automatically regulates an AC fan's speed** to keep the room at that target, measuring the actual heat index with a sensor and closing the loop. You set the schedule from on-device buttons or from a phone (Bluetooth / Wi-Fi app). It won a **Gold Medal at the SLAAS Invention Competition (2019)**, was selected as a **Sri Lankan representative at the APICTA (Asia Pacific ICT Alliance) Invention Competition 2021**, and earned a **Merit at the Young Computer Scientist Competition 2021**.
 
 ## The problem
 
@@ -60,8 +60,9 @@ A companion app sets the 24-hour temperature profile remotely — one slider per
 
 ## 🏆 Recognition
 
-- 🥇 **Gold Medal — All Island School Inventors Competition 2019**, Sri Lanka Association for the Advancement of Science (SLAAS).
-- **APICTA (Asia Pacific ICT Alliance) Awards 2021** — competed representing Sri Lanka (Malaysia).
+- 🥇 **Gold Medal — Invention Competition 2019**, Sri Lanka Association for the Advancement of Science (SLAAS).
+- 🌏 **Asia Pacific ICT Alliance (APICTA) Awards — Invention Competition 2021** — selected as a **Sri Lankan representative**.
+- 🎖️ **Young Computer Scientist Competition 2021 — Merit.**
 
 ## What I learned
 
